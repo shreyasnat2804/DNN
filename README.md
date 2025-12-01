@@ -113,7 +113,3 @@ net.backward(gradients);
 // Update Weights
 net.update_weights(learning_rate);
 ```
-
-## License
-
-This project is open-source and available under the MIT License.
